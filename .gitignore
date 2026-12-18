@@ -1,0 +1,13 @@
+node_modules/
+.metertab.json
+.metertab.json.*
+data/
+.env
+.env.*
+*.env
+*.key
+*.pem
+*secret*
+*.log
+.DS_Store
+contracts/*.wasm

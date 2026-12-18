@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@stellar/mpp": "github:stellar/stellar-mpp-sdk",
+    "@stellar/stellar-sdk": "17.5.0",
+    "express": "^5.3.0",
+    "mppx": "^0.6.31",
+    "viem": "^2.58.13"
+  },
+  "description": "MeterTab \u2014 per-chunk metered API streaming billed via Stellar MPP Session payment channels",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "metertab",
+  "scripts": {
+    "client": "node src/client.mjs",
+    "demo": "node src/demo.mjs",
+    "server": "node src/server.mjs",
+    "setup": "node src/setup.mjs",
+    "close": "node src/close.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KODAM27/metertab"
+  }
+}
