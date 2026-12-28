@@ -8,6 +8,9 @@ whole tab in a single close transaction. The unspent deposit is refunded.
 
 Built for **Stellar Hacks: Full Orbit** (DoraHacks). Testnet, native XLM.
 
+- Demo video: https://youtu.be/UrA5CFLZJ3o
+- DoraHacks BUIDL: https://dorahacks.io/build/55342
+
 ## Why
 
 Per-request billing is too coarse for streaming APIs (LLM tokens, data
@@ -47,9 +50,11 @@ inside it.
 
 ## Quickstart (testnet)
 
-Requires Node ≥ 22. First build the channel WASM from the official
-`stellar-experimental/one-way-channel` repo — see
-[`contracts/README.md`](contracts/README.md).
+Requires Node ≥ 22. The channel WASM is committed at
+`contracts/channel.wasm` (unmodified build of the official
+`stellar-experimental/one-way-channel` contract, Apache-2.0; SHA-256 in
+[`contracts/README.md`](contracts/README.md)), so no Rust/Stellar CLI
+toolchain is needed to run the demo.
 
 ```sh
 npm install
@@ -108,9 +113,9 @@ one command (after `setup`).
 - [x] MPP Session channel spike (testnet, end to end)
 - [x] Metering server, persistent commitment store, close settlement
 - [x] Live dashboard + agent budget cap
-- [ ] Public repo (prepared locally, publishing pending)
-- [ ] Demo video (shot plan in [`DEMO.md`](DEMO.md))
-- [ ] DoraHacks submission (target night of 29 Dec 2026)
+- [x] Public repo
+- [x] Demo video (https://youtu.be/UrA5CFLZJ3o)
+- [x] DoraHacks submission (BUIDL 55342, submitted 18 Dec 2026)
 - [ ] USDC pricing
 
 ## License
